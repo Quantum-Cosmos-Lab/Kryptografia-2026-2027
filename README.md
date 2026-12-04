@@ -30,6 +30,7 @@ Prowadzący: dr Piotr Czarnik, mgr Bartosz Grygielski
 - [Lista 6](Lista%206)
 - [Lista 7](Lista%207)
 - [Lista 8](Lista%208)
+- [Lista 9](Lista%209)
 
 ## Lista wykładów
 
